@@ -1,0 +1,18 @@
+/* Brand: teal #2F7F7B, cream #FFFBF5 (was #FFF8EE), blush darkened to #B8456B, sunshine darkened to #946C00 */
+@import url('https://fonts.googleapis.com/css2?family=Nunito&display=swap');
+
+body { background-color: #FFFBF5; color: #2F7F7B; font-family: Nunito, sans-serif; }
+
+#header { background-color: #2F7F7B; color: #FFFFFF; padding: 5px 20px; margin: 0 -15px 15px -15px; }
+
+h2, h3 { color: #2F7F7B; }
+
+.well { background-color: #B8456B; color: #FFFFFF; border: none; }
+
+input, select, .form-control { color: #2F7F7B; }
+
+.btn { background-color: #946C00; color: #FFFFFF; }
+
+.shiny-output-error-validation { color: #2F7F7B; font-weight: bold; }
+
+*:focus-visible { outline: 3px solid #2F7F7B; box-shadow: 0 0 0 6px #FFFFFF; }
